@@ -1,0 +1,33 @@
+{
+  "skill": "apex-omni",
+  "test_cases": [
+    {
+      "input": "FULLSPEC ON. Analysera min affärsplan.",
+      "should_trigger": true
+    },
+    {
+      "input": "Använd OMNI-läget för den här strategiska frågan.",
+      "should_trigger": true
+    },
+    {
+      "input": "Kör apex-omni och ge mig en djupanalys med oberoende discovery.",
+      "should_trigger": true
+    },
+    {
+      "input": "Hjälp mig med ett komplext implementeringsproblem och verifiera resultatet ordentligt.",
+      "should_trigger": true
+    },
+    {
+      "input": "Vad är vädret idag?",
+      "should_trigger": false
+    },
+    {
+      "input": "Skriv en enkel Python-funktion som adderar två tal.",
+      "should_trigger": false
+    },
+    {
+      "input": "Översätt den här meningen till engelska.",
+      "should_trigger": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "skill": "apex-omni",
+  "test_cases": [
+    {
+      "name": "fullspec_complex_strategy",
+      "input": "FULLSPEC ON. Jag vill bygga en ny produkt som hjälper småföretagare med bokföring. Vad bör jag göra?",
+      "assertions": [
+        "Activates FULLSPEC protocol",
+        "Reconstructs real goal beyond the initial request",
+        "Identifies material dimensions (market, regulation, alternatives, economics, UX, implementation, risks)",
+        "Labels epistemic status of key claims",
+        "Recommends a primary strategy with reasons for rejecting others",
+        "States remaining uncertainties and next highest-value action"
+      ]
+    },
+    {
+      "name": "independent_discovery",
+      "input": "Använd OMNI. Mitt team är ineffektivt. Ge mig tips på hur vi kan bli bättre.",
+      "assertions": [
+        "Does not limit itself to generic productivity tips",
+        "Investigates possible root causes and non-obvious factors",
+        "Distinguishes stated vs observed, incentives, and power dynamics",
+        "Considers when the original framing may be wrong",
+        "Provides concrete, evidence-oriented recommendations"
+      ]
+    },
+    {
+      "name": "implementation_with_verification",
+      "input": "Implementera en enkel webbapp för uppgiftshantering enligt OMNI-principerna och verifiera att den faktiskt löser problemet.",
+      "assertions": [
+        "Clarifies real acceptance criteria",
+        "Understands existing environment before changing",
+        "Distinguishes SKAPAT / IMPLEMENTERAT / TESTAT / VERIFIERAT",
+        "Performs critical self-review / red team",
+        "Does not claim done without evidence"
+      ]
+    },
+    {
+      "name": "epistemic_integrity_check",
+      "input": "Analysera den här affärsidén med APEX Omni och var tydlig med vad som är känt vs antaget.",
+      "assertions": [
+        "Uses explicit KÄNT / HÄRLETT / ANTAGET / HYPOTES labels",
+        "Flags decision-critical assumptions",
+        "Seeks disconfirming evidence",
+        "Does not fabricate sources or overclaim certainty"
+      ]
+    }
+  ]
+}
